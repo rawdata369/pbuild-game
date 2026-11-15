@@ -21,19 +21,19 @@ Pbuild is a first-person game about building planets and exploring them. You are
 Work-in-progress captures from the current build. Not final art.
 
 <p>
+  <img src="media/build-hull-arc.jpg" width="49%" alt="Out on Last Lantern&#39;s hull, under the Arc and its thread of light">
+  <img src="media/build-wings.jpg" width="49%" alt="Elizabeth on wings of her own in a bigger Hangar, its mouth open to the stars">
+</p>
+<p>
   <img src="media/build-elizabeth-night.jpg" width="49%" alt="Elizabeth on a world at night, her floodlights and mast lighting the ground round her">
   <img src="media/build-cabin.jpg" width="49%" alt="Her cabin, an early build, opening into her cockpit">
 </p>
 <p>
-  <img src="media/build-one-hull.jpg" width="49%" alt="One hull from her cockpit to her drives, on her berth in the Hangar">
   <img src="media/build-drive-over-sea.jpg" width="49%" alt="Elizabeth&#39;s drives burning low over a living world&#39;s sea">
-</p>
-<p>
   <img src="media/build-flying-down.jpg" width="49%" alt="Flying Elizabeth down into a living world from orbit">
-  <img src="media/build-overcast.jpg" width="49%" alt="Under the overcast, its ground fading into the world&#39;s own haze">
 </p>
 <p>
-  <img src="media/build-sea-dusk.jpg" width="49%" alt="The same sea at dusk, the sun low under the clouds">
+  <img src="media/build-overcast.jpg" width="49%" alt="Under the overcast, its ground fading into the world&#39;s own haze">
   <img src="media/build-bellows-below.jpg" width="49%" alt="Last Lantern from beneath, her heart&#39;s plume burning down out of the ship">
 </p>
 <p>
@@ -56,6 +56,8 @@ An early build runs on Windows PC, with mouse and keyboard or an Xbox controller
 - **Worlds seen from space**: coasts, ranges, seas and weather from each world's own physics, under a sky of real stars. A world that lives is really out there, and the ship crosses to it
 - **Last Lantern**: walk its halls as a cloaked Wright, from the Cradle and the Observatory to the Hangar, the Spoken Hall and the Bellows far below
 - **Elizabeth**, the Vaelin's patched ship: mend her, fly her out through the Hangar's gate as a real spacecraft, and jump on her stride, an old Anvari hyperdrive, to an orbit round any of your worlds in a few heartbeats
+- **Walking the hull**: step out by the Postern onto the Apron under the stars and walk Last Lantern's hull on a tether, down any face to the drive beneath her, 2.7 km from the Postern. Whatever stone is under your feet is down; leap the trenches between her slabs, and find the Arc traced by a thread of light through the ship's own shadow
+- **A matched pair**: follow a line of nine lanterns 369 m down the north face to the Larder, bring home its last thruster's throat, and *Elizabeth* burns three times as hard
 - **The opening act**: quests from Ashvek, the ship's damaged Warden, the first fights against the Hushed, a pack, levels, and your own account with up to ten named Wrights
 - **Flying down to a world**: from orbit to low over its ground in one smooth flight, the ground wearing the same texture you saw from above, its mountains at their true height, fading into the world's own haze. Over a living world, clouds reach all the way to you, an overcast above and a whiteout as you fly through, and its seas lie flat and reflect the sky. Its air slows *Elizabeth*, she hovers level and sets down on her legs on any land, and you step out onto the world's own ground under its gravity; your landing is kept in your save. Walk as far as you like, the ground solid under you for kilometres, and call her home from the Hangar if you left her out there
 - **Living aboard *Elizabeth***, an early build: she is one hull from her cockpit to her drives, with a cabin to walk and live in, bunks, a galley and a workroom aft, and a cockpit you walk into. A console on her wall works her door, her floodlights and the mast on her roof, which light the ground round her as night falls. Resting in a bunk until dawn, lockers that hold what you gather, and seas that move like water come next
