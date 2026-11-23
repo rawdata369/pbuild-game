@@ -1,6 +1,6 @@
 # Pbuild
 
-***Worlds Remain.*** A game by [RawData Studio](https://rawdata.cloud).
+***Worlds Remain.*** A game by [RawData Studio](https://rawdatastudio.com).
 
 ![The title on the galaxy, Rime rising as a crescent in the corner](media/build-title.jpg)
 
@@ -21,19 +21,27 @@ Pbuild is a first-person game about building planets and exploring them. You are
 Work-in-progress captures from the current build. Not final art.
 
 <p>
+  <img src="media/build-snow-among-firs.jpg" width="49%" alt="Winter on a world: snow under the firs, their shadows long across it">
+  <img src="media/build-fir-wood.jpg" width="49%" alt="Walking up into a fir wood on a world you spoke">
+</p>
+<p>
+  <img src="media/build-swim.jpg" width="49%" alt="Swimming out to Elizabeth, afloat off a world&#39;s shore">
+  <img src="media/build-under-the-sea.jpg" width="49%" alt="Under the sea, its surface a window on the sky">
+</p>
+<p>
+  <img src="media/build-bench.jpg" width="49%" alt="Her bench, reading a world from what you brought it">
   <img src="media/build-hull-arc.jpg" width="49%" alt="Out on Last Lantern&#39;s hull, under the Arc and its thread of light">
+</p>
+<p>
   <img src="media/build-wings.jpg" width="49%" alt="Elizabeth on wings of her own in a bigger Hangar, its mouth open to the stars">
-</p>
-<p>
   <img src="media/build-elizabeth-night.jpg" width="49%" alt="Elizabeth on a world at night, her floodlights and mast lighting the ground round her">
+</p>
+<p>
   <img src="media/build-cabin.jpg" width="49%" alt="Her cabin, an early build, opening into her cockpit">
-</p>
-<p>
   <img src="media/build-drive-over-sea.jpg" width="49%" alt="Elizabeth&#39;s drives burning low over a living world&#39;s sea">
-  <img src="media/build-flying-down.jpg" width="49%" alt="Flying Elizabeth down into a living world from orbit">
 </p>
 <p>
-  <img src="media/build-overcast.jpg" width="49%" alt="Under the overcast, its ground fading into the world&#39;s own haze">
+  <img src="media/build-flying-down.jpg" width="49%" alt="Flying Elizabeth down into a living world from orbit">
   <img src="media/build-bellows-below.jpg" width="49%" alt="Last Lantern from beneath, her heart&#39;s plume burning down out of the ship">
 </p>
 <p>
@@ -61,6 +69,8 @@ An early build runs on Windows PC, with mouse and keyboard or an Xbox controller
 - **The opening act**: quests from Ashvek, the ship's damaged Warden, the first fights against the Hushed, a pack, levels, and your own account with up to ten named Wrights
 - **Flying down to a world**: from orbit to low over its ground in one smooth flight, the ground wearing the same texture you saw from above, its mountains at their true height, fading into the world's own haze. Over a living world, clouds reach all the way to you, an overcast above and a whiteout as you fly through, and its seas lie flat and reflect the sky. Its air slows *Elizabeth*, she hovers level and sets down on her legs on any land, and you step out onto the world's own ground under its gravity; your landing is kept in your save. Walk as far as you like, the ground solid under you for kilometres, and call her home from the Hangar if you left her out there
 - **Living aboard *Elizabeth***, an early build: she is one hull from her cockpit to her drives, with a cabin to walk and live in, bunks, a galley and a workroom aft, and a cockpit you walk into. A console on her wall works her door, her floodlights and the mast on her roof, which light the ground round her as night falls. Resting in a bunk until dawn, lockers that hold what you gather, and seas that move like water come next
+- **Seas you can swim in**: a world's seas move, their waves raised by its own wind and breaking on its shores. Swim out and dive beneath, with *Elizabeth* afloat beside you, and read the world at her bench from the rock, ironstone and ice you gather
+- **Forests, seasons and snow**: tall firs stand where a world's own rain and warmth grow them, solid to walk among. Every world has a year of its own, worked out from its orbit and the lean of its pole, and in winter the snow line comes down the hills and climbs back in summer
 
 ## Roadmap
 | Phase | Status |
@@ -84,7 +94,7 @@ The full roadmap, with what each phase holds, is on [pbuild.space](https://pbuil
 ## Get Involved
 - **Questions, ideas, or just want to say hi?** Start a thread in [Discussions](../../discussions).
 - **Feedback on something you've seen?** Open an [issue](../../issues/new/choose).
-- **Follow along** at [pbuild.space](https://pbuild.space) and [rawdata.cloud](https://rawdata.cloud).
+- **Follow along** at [pbuild.space](https://pbuild.space), where the [build log](https://pbuild.space/log/) tells every session as it happened and there is a [feed](https://pbuild.space/feed.xml) to subscribe to, and at [rawdatastudio.com](https://rawdatastudio.com).
 
 ## Built With
 Unity 6 (URP) and C#.
