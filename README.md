@@ -11,38 +11,48 @@ Pbuild is a first-person game about building planets and exploring them. You are
 > This repository is Pbuild's public home: screenshots, progress, and a place for your questions and ideas. The game's source code is private while we build it.
 
 ## The Idea
-- **Begin among the Vaelin** (*Children of Light*), under a red dwarf beside a world the Long Cold has frozen, and follow the story of Elizabeth, the Wright who came before you
-- **Build a planet in minutes**: set its orbit, mass, composition, spin, tilt, air and water
-- **The physics decides the rest**: gravity, temperature, seasons, day length, and whether it can hold an atmosphere or oceans
-- **Explore what you made**, from orbit to the ground with no loading screens
-- **Uncover an ancient story**: why the Anvari vanished, and what the Long Cold wants
+Most games hand you a universe. Pbuild asks you to make one, a world at a time, and then lets you walk on it.
+
+- **Build.** Set a planet's orbit, mass, composition, spin, tilt, air and water. It takes minutes, and it costs nothing to try.
+- **See what physics makes of it.** Gravity, temperature, day length, seasons, seas and weather all follow from the choices you made.
+- **Explore it.** Fly down from orbit and step out onto the ground, with no loading screen between the two.
+- **Keep it alive.** Worlds can slip away. Tending them with what you gather is the heart of the game to come.
+- **Follow the story.** Wake an ancient worldship, trace the path of Elizabeth, the Wright who came before you, and learn why its makers, the Anvari, vanished.
 
 ## From the Build
 Work-in-progress captures from the current build. Not final art.
 
 <p>
-  <img src="media/build-snow-among-firs.jpg" width="49%" alt="Winter on a world: snow under the firs, their shadows long across it">
-  <img src="media/build-fir-wood.jpg" width="49%" alt="Walking up into a fir wood on a world you spoke">
+  <img src="media/build-autumn-woods.jpg" width="49%" alt="Elizabeth set down in an autumn wood">
+  <img src="media/build-landing-terrace.jpg" width="49%" alt="On the landing terrace of Rime&#x27;s first town, snow falling">
+</p>
+<p>
+  <img src="media/build-night-snow.jpg" width="49%" alt="Night snow in Elizabeth&#x27;s floodlights">
+  <img src="media/build-broadleaves.jpg" width="49%" alt="Broadleaf trees turning as the year cools">
+</p>
+<p>
+  <img src="media/build-autumn-walk.jpg" width="49%" alt="Fallen leaves, ferns and long shadows">
+  <img src="media/build-winter-set-down.jpg" width="49%" alt="Set down in a winter forest, snow still falling">
+</p>
+<p>
+  <img src="media/build-snow-on-firs.jpg" width="49%" alt="Snow on the firs after a fall">
+  <img src="media/build-night-rain.jpg" width="49%" alt="Heavy rain at night, caught in her floodlights">
+</p>
+<p>
+  <img src="media/build-hangar-lamplit.jpg" width="49%" alt="Elizabeth on her berth in the lamplit Hangar">
+  <img src="media/build-cradle.jpg" width="49%" alt="The Cradle, where you wake aboard Last Lantern">
 </p>
 <p>
   <img src="media/build-swim.jpg" width="49%" alt="Swimming out to Elizabeth, afloat off a world&#39;s shore">
   <img src="media/build-under-the-sea.jpg" width="49%" alt="Under the sea, its surface a window on the sky">
 </p>
 <p>
-  <img src="media/build-bench.jpg" width="49%" alt="Her bench, reading a world from what you brought it">
   <img src="media/build-hull-arc.jpg" width="49%" alt="Out on Last Lantern&#39;s hull, under the Arc and its thread of light">
-</p>
-<p>
-  <img src="media/build-wings.jpg" width="49%" alt="Elizabeth on wings of her own in a bigger Hangar, its mouth open to the stars">
-  <img src="media/build-elizabeth-night.jpg" width="49%" alt="Elizabeth on a world at night, her floodlights and mast lighting the ground round her">
-</p>
-<p>
   <img src="media/build-cabin.jpg" width="49%" alt="Her cabin, an early build, opening into her cockpit">
-  <img src="media/build-drive-over-sea.jpg" width="49%" alt="Elizabeth&#39;s drives burning low over a living world&#39;s sea">
 </p>
 <p>
-  <img src="media/build-flying-down.jpg" width="49%" alt="Flying Elizabeth down into a living world from orbit">
-  <img src="media/build-bellows-below.jpg" width="49%" alt="Last Lantern from beneath, her heart&#39;s plume burning down out of the ship">
+  <img src="media/build-drive-over-sea.jpg" width="49%" alt="Elizabeth&#39;s drives burning low over a living world&#39;s sea">
+  <img src="media/world-near-watch.jpg" width="49%" alt="A world you spoke, filling the Observatory">
 </p>
 <p>
   <img src="media/forge-dials.jpg" width="49%" alt="Writing a world at the Forge&#39;s console">
@@ -50,27 +60,38 @@ Work-in-progress captures from the current build. Not final art.
 </p>
 <p>
   <img src="media/build-spoken-columns.jpg" width="49%" alt="The Spoken Hall&#39;s columns, gold words climbing into the dark">
-  <img src="media/build-long-hall-fight.jpg" width="49%" alt="A fight in the Long Hall">
-</p>
-<p>
   <img src="media/hushed-unbind.jpg" width="49%" alt="Unbind lands on a Hushed Mender">
-  <img src="media/world-near-watch.jpg" width="49%" alt="A world you spoke, filling the Observatory">
 </p>
 
 ## What's in the Build So Far
-An early build runs on Windows PC, with mouse and keyboard or an Xbox controller. It isn't available to play yet.
+An early build runs on Windows PC, with mouse and keyboard or an Xbox controller. It isn't available to play yet. Everything below works in it.
 
-- **The Forge**: write a world at the console and watch its gravity, warmth, seas, ice and clouds follow every dial. Speak it, and it lives its first thousand million years on the hologram until the Keepers answer: it *remains*, it is *slipping*, or it is *unspoken*
-- **Worlds seen from space**: coasts, ranges, seas and weather from each world's own physics, under a sky of real stars. A world that lives is really out there, and the ship crosses to it
-- **Last Lantern**: walk its halls as a cloaked Wright, from the Cradle and the Observatory to the Hangar, the Spoken Hall and the Bellows far below
-- **Elizabeth**, the Vaelin's patched ship: mend her, fly her out through the Hangar's gate as a real spacecraft, and jump on her stride, an old Anvari hyperdrive, to an orbit round any of your worlds in a few heartbeats
-- **Walking the hull**: step out by the Postern onto the Apron under the stars and walk Last Lantern's hull on a tether, down any face to the drive beneath her, 2.7 km from the Postern. Whatever stone is under your feet is down; leap the trenches between her slabs, and find the Arc traced by a thread of light through the ship's own shadow
-- **A matched pair**: follow a line of nine lanterns 369 m down the north face to the Larder, bring home its last thruster's throat, and *Elizabeth* burns three times as hard
-- **The opening act**: quests from Ashvek, the ship's damaged Warden, the first fights against the Hushed, a pack, levels, and your own account with up to ten named Wrights
-- **Flying down to a world**: from orbit to low over its ground in one smooth flight, the ground wearing the same texture you saw from above, its mountains at their true height, fading into the world's own haze. Over a living world, clouds reach all the way to you, an overcast above and a whiteout as you fly through, and its seas lie flat and reflect the sky. Its air slows *Elizabeth*, she hovers level and sets down on her legs on any land, and you step out onto the world's own ground under its gravity; your landing is kept in your save. Walk as far as you like, the ground solid under you for kilometres, and call her home from the Hangar if you left her out there
-- **Living aboard *Elizabeth***, an early build: she is one hull from her cockpit to her drives, with a cabin to walk and live in, bunks, a galley and a workroom aft, and a cockpit you walk into. A console on her wall works her door, her floodlights and the mast on her roof, which light the ground round her as night falls. Resting in a bunk until dawn, lockers that hold what you gather, and seas that move like water come next
-- **Seas you can swim in**: a world's seas move, their waves raised by its own wind and breaking on its shores. Swim out and dive beneath, with *Elizabeth* afloat beside you, and read the world at her bench from the rock, ironstone and ice you gather
-- **Forests, seasons and snow**: tall firs stand where a world's own rain and warmth grow them, solid to walk among. Every world has a year of its own, worked out from its orbit and the lean of its pole, and in winter the snow line comes down the hills and climbs back in summer
+### Create worlds
+- Shape a planet at the Forge and watch its seas, ice and clouds respond on the hologram as you turn each dial
+- Run it through its first billion years and learn whether it endures, and why
+- Cross to the world you made, and write more of them under other stars
+
+### Fly and land
+- Pilot *Elizabeth*, your patched-together ship, with real momentum and gravity
+- Descend from orbit through cloud and air, then land on open ground, in a forest clearing or on the sea
+- Use her as a base, with a cabin, storage, a bunk, a workbench and floodlights
+
+### Explore on foot
+- Walk for kilometres across terrain shaped by each world's climate: mountains, valleys, deserts, meadows and forests
+- See the seasons turn, with rain, snow, hail and lying snow you leave footprints in
+- Swim and dive in seas whose waves follow the world's own wind and gravity
+- Gather rock, iron and ice, and study them aboard *Elizabeth* to learn about the world they came from
+
+### Uncover Last Lantern
+- Explore a worldship three kilometres tall, from its frozen halls to the drive at its heart
+- Take on quests that wake the ship, mend *Elizabeth* and follow her namesake's trail
+- Face the Hushed, the ship's lost caretakers, and quiet them with words of warmth, not weapons
+- Walk the outside of the hull on a tether, where the stone underfoot is always down
+
+### Play your way
+- Mouse and keyboard or an Xbox controller, with every key and button rebindable
+- Up to ten named characters on one account, each with their own game
+- Graphics settings that let older PCs trade detail for speed
 
 ## Roadmap
 | Phase | Status |
@@ -84,8 +105,8 @@ An early build runs on Windows PC, with mouse and keyboard or an Xbox controller
 | Foundations for Play | Complete · November 2026 |
 | Waking Last Lantern | In progress |
 | Worlds You Can Walk | In progress |
-| Tending Seeds | Next |
-| Together | Planned |
+| Tending Seeds | In progress |
+| Together | Next |
 | Living Worlds | Planned |
 | The Spiral's Story | Planned |
 
@@ -93,6 +114,7 @@ The full roadmap, with what each phase holds, is on [pbuild.space](https://pbuil
 
 ## Get Involved
 - **Questions, ideas, or just want to say hi?** Start a thread in [Discussions](../../discussions).
+- **Want to join the team, or fund or publish the game?** We are looking for people in art, animation, sound, design and engineering, and for funding to take Pbuild to release. Write to [partners@rawdatastudio.com](mailto:partners@rawdatastudio.com). This is an invitation to talk, not an offer to sell securities.
 - **Feedback on something you've seen?** Open an [issue](../../issues/new/choose).
 - **Follow along** at [pbuild.space](https://pbuild.space), where the [build log](https://pbuild.space/log/) tells every session as it happened and there is a [feed](https://pbuild.space/feed.xml) to subscribe to, and at [rawdatastudio.com](https://rawdatastudio.com).
 
