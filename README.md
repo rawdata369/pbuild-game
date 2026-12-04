@@ -23,6 +23,26 @@ Most games hand you a universe. Pbuild asks you to make one, a world at a time, 
 Work-in-progress captures from the current build. Not final art.
 
 <p>
+  <img src="media/build-map-delta.jpg" width="49%" alt="The map in the corner of your sight: a gold Delta with a compass ring that turns as you look round">
+  <img src="media/build-map-kept-quarter.jpg" width="49%" alt="The map fills in as you walk, and names the place you are in">
+</p>
+<p>
+  <img src="media/build-tool-from-above.jpg" width="49%" alt="The building tool from above the Kept Quarter">
+  <img src="media/build-beside-elizabeth.jpg" width="49%" alt="Building on foot beside Elizabeth on the landing terrace">
+</p>
+<p>
+  <img src="media/build-pyramid-night.jpg" width="49%" alt="Edgestill&#x27;s great pyramid at night">
+  <img src="media/build-stepped-pyramid.jpg" width="49%" alt="A stepped pyramid with a causeway up its face">
+</p>
+<p>
+  <img src="media/build-waykindle.jpg" width="49%" alt="Rain on Waykindle, the first village">
+  <img src="media/build-road-north.jpg" width="49%" alt="The road north to Waykindle through an autumn wood in the rain">
+</p>
+<p>
+  <img src="media/build-inside-a-house.jpg" width="49%" alt="Inside one of the first town&#x27;s houses">
+  <img src="media/build-old-stones.jpg" width="49%" alt="A lane of old stones set in earth past the Kept Quarter&#x27;s houses">
+</p>
+<p>
   <img src="media/build-autumn-woods.jpg" width="49%" alt="Elizabeth set down in an autumn wood">
   <img src="media/build-landing-terrace.jpg" width="49%" alt="On the landing terrace of Rime&#x27;s first town, snow falling">
 </p>
@@ -79,6 +99,8 @@ An early build runs on Windows PC, with mouse and keyboard or an Xbox controller
 ### Explore on foot
 - Walk for kilometres across terrain shaped by each world's climate: mountains, valleys, deserts, meadows and forests
 - See the seasons turn, with rain, snow, hail and lying snow you leave footprints in
+- Brave Rime's cold with a fire you carry, the Waywarm, and the way-fires along its roads
+- Find your way with a gold, triangular map in the corner of your sight that fills in as you explore, turns its compass as you look round, and marks places close by that you haven't reached
 - Swim and dive in seas whose waves follow the world's own wind and gravity
 - Gather rock, iron and ice, and study them aboard *Elizabeth* to learn about the world they came from
 
@@ -91,6 +113,7 @@ An early build runs on Windows PC, with mouse and keyboard or an Xbox controller
 ### Play your way
 - Mouse and keyboard or an Xbox controller, with every key and button rebindable
 - Up to ten named characters on one account, each with their own game
+- A character screen showing how your Wright has grown, with each word they speak drawn as its own Anvari figure
 - Graphics settings that let older PCs trade detail for speed
 
 ## Roadmap
