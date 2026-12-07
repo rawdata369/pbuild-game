@@ -23,64 +23,64 @@ Most games hand you a universe. Pbuild asks you to make one, a world at a time, 
 Work-in-progress captures from the current build. Not final art.
 
 <p>
+  <img src="media/build-rime-from-observatory.jpg" width="49%" alt="Rime at night from the Observatory, where you look for a steady light on the ice">
+  <img src="media/build-cellar-stair.jpg" width="49%" alt="Down the cellar stair, tall enough to stand in, lit from the room above">
+</p>
+<p>
+  <img src="media/build-cellar-opening.jpg" width="49%" alt="A cellar under a house in the Kept Quarter, its opening rimmed in gold">
+  <img src="media/build-pit-stair.jpg" width="49%" alt="A pit with a stair out, its steps cut in rock low down and earth near the top">
+</p>
+<p>
+  <img src="media/build-pit-fir-wood.jpg" width="49%" alt="A pit dug with the building tool in a fir wood outside Edgestill, with a ramp to walk out by">
   <img src="media/build-map-delta.jpg" width="49%" alt="The map in the corner of your sight: a gold Delta with a compass ring that turns as you look round">
+</p>
+<p>
   <img src="media/build-map-kept-quarter.jpg" width="49%" alt="The map fills in as you walk, and names the place you are in">
-</p>
-<p>
   <img src="media/build-tool-from-above.jpg" width="49%" alt="The building tool from above the Kept Quarter">
+</p>
+<p>
   <img src="media/build-beside-elizabeth.jpg" width="49%" alt="Building on foot beside Elizabeth on the landing terrace">
-</p>
-<p>
   <img src="media/build-pyramid-night.jpg" width="49%" alt="Edgestill&#x27;s great pyramid at night">
+</p>
+<p>
   <img src="media/build-stepped-pyramid.jpg" width="49%" alt="A stepped pyramid with a causeway up its face">
-</p>
-<p>
   <img src="media/build-waykindle.jpg" width="49%" alt="Rain on Waykindle, the first village">
+</p>
+<p>
   <img src="media/build-road-north.jpg" width="49%" alt="The road north to Waykindle through an autumn wood in the rain">
-</p>
-<p>
   <img src="media/build-inside-a-house.jpg" width="49%" alt="Inside one of the first town&#x27;s houses">
+</p>
+<p>
   <img src="media/build-old-stones.jpg" width="49%" alt="A lane of old stones set in earth past the Kept Quarter&#x27;s houses">
-</p>
-<p>
   <img src="media/build-autumn-woods.jpg" width="49%" alt="Elizabeth set down in an autumn wood">
+</p>
+<p>
   <img src="media/build-landing-terrace.jpg" width="49%" alt="On the landing terrace of Rime&#x27;s first town, snow falling">
-</p>
-<p>
   <img src="media/build-night-snow.jpg" width="49%" alt="Night snow in Elizabeth&#x27;s floodlights">
+</p>
+<p>
   <img src="media/build-broadleaves.jpg" width="49%" alt="Broadleaf trees turning as the year cools">
-</p>
-<p>
   <img src="media/build-autumn-walk.jpg" width="49%" alt="Fallen leaves, ferns and long shadows">
+</p>
+<p>
   <img src="media/build-winter-set-down.jpg" width="49%" alt="Set down in a winter forest, snow still falling">
-</p>
-<p>
   <img src="media/build-snow-on-firs.jpg" width="49%" alt="Snow on the firs after a fall">
+</p>
+<p>
   <img src="media/build-night-rain.jpg" width="49%" alt="Heavy rain at night, caught in her floodlights">
-</p>
-<p>
   <img src="media/build-hangar-lamplit.jpg" width="49%" alt="Elizabeth on her berth in the lamplit Hangar">
+</p>
+<p>
   <img src="media/build-cradle.jpg" width="49%" alt="The Cradle, where you wake aboard Last Lantern">
-</p>
-<p>
   <img src="media/build-swim.jpg" width="49%" alt="Swimming out to Elizabeth, afloat off a world&#39;s shore">
+</p>
+<p>
   <img src="media/build-under-the-sea.jpg" width="49%" alt="Under the sea, its surface a window on the sky">
-</p>
-<p>
   <img src="media/build-hull-arc.jpg" width="49%" alt="Out on Last Lantern&#39;s hull, under the Arc and its thread of light">
+</p>
+<p>
   <img src="media/build-cabin.jpg" width="49%" alt="Her cabin, an early build, opening into her cockpit">
-</p>
-<p>
   <img src="media/build-drive-over-sea.jpg" width="49%" alt="Elizabeth&#39;s drives burning low over a living world&#39;s sea">
-  <img src="media/world-near-watch.jpg" width="49%" alt="A world you spoke, filling the Observatory">
-</p>
-<p>
-  <img src="media/forge-dials.jpg" width="49%" alt="Writing a world at the Forge&#39;s console">
-  <img src="media/forge-answer.jpg" width="49%" alt="The Forge answering a world just spoken">
-</p>
-<p>
-  <img src="media/build-spoken-columns.jpg" width="49%" alt="The Spoken Hall&#39;s columns, gold words climbing into the dark">
-  <img src="media/hushed-unbind.jpg" width="49%" alt="Unbind lands on a Hushed Mender">
 </p>
 
 ## What's in the Build So Far
@@ -99,19 +99,19 @@ An early build runs on Windows PC, with mouse and keyboard or an Xbox controller
 ### Explore on foot
 - Walk for kilometres across terrain shaped by each world's climate: mountains, valleys, deserts, meadows and forests
 - See the seasons turn, with rain, snow, hail and lying snow you leave footprints in
-- Brave Rime's cold with a fire you carry, the Waywarm, and the way-fires along its roads
+- Brave Rime's cold with a fire you carry, the Waywarm, learned at Waykindle and made with your own waycoal, kept filled by the figure Draw from Stareway's last watcher, and the way-fires along its roads
 - Find your way with a gold, triangular map in the corner of your sight that fills in as you explore, turns its compass as you look round, and marks places close by that you haven't reached
 - Swim and dive in seas whose waves follow the world's own wind and gravity
 - Gather rock, iron and ice, and study them aboard *Elizabeth* to learn about the world they came from
 
 ### Uncover Last Lantern
 - Explore a worldship three kilometres tall, from its frozen halls to the drive at its heart
-- Take on quests that wake the ship, mend *Elizabeth* and follow her namesake's trail
-- Face the Hushed, the ship's lost caretakers, and quiet them with words of warmth, not weapons
+- Take on quests that wake the ship, mend *Elizabeth* and follow her namesake's trail, down to Rime and the smith who went after her
+- Face the Hushed, the ship's lost caretakers, and quiet them with words of warmth, not weapons, and on Rime the beasts of the ice and Stareway's first boss, packs that find their way to you and call each other in one after another
 - Walk the outside of the hull on a tether, where the stone underfoot is always down
 
 ### Play your way
-- Mouse and keyboard or an Xbox controller, with every key and button rebindable
+- Mouse and keyboard or an Xbox controller, with every key and button rebindable, and a free cursor you click the world with if you prefer it
 - Up to ten named characters on one account, each with their own game
 - A character screen showing how your Wright has grown, with each word they speak drawn as its own Anvari figure
 - Graphics settings that let older PCs trade detail for speed
