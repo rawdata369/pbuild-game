@@ -23,6 +23,18 @@ Most games hand you a universe. Pbuild asks you to make one, a world at a time, 
 Work-in-progress captures from the current build. Not final art.
 
 <p>
+  <img src="media/build-gorge-back.jpg" width="49%" alt="Looking back down the gorge on the road to Stareway, between walls of ice 150 m high">
+  <img src="media/build-valley-to-gorge.jpg" width="49%" alt="The road to Stareway climbs a valley that closes into a gorge of ice">
+</p>
+<p>
+  <img src="media/build-ice-ledges.jpg" width="49%" alt="Rime&#x27;s first mountain range, its flank stepped with bands of ice ledges">
+  <img src="media/build-road-to-stareway.jpg" width="49%" alt="At Stareway&#x27;s gate, the new range on the skyline">
+</p>
+<p>
+  <img src="media/build-snow-firs.jpg" width="49%" alt="Snow firs on the Cold Passage">
+  <img src="media/build-road-north-autumn.jpg" width="49%" alt="A stone road through autumn woods on Rime">
+</p>
+<p>
   <img src="media/build-rime-from-observatory.jpg" width="49%" alt="Rime at night from the Observatory, where you look for a steady light on the ice">
   <img src="media/build-cellar-stair.jpg" width="49%" alt="Down the cellar stair, tall enough to stand in, lit from the room above">
 </p>
@@ -70,18 +82,6 @@ Work-in-progress captures from the current build. Not final art.
   <img src="media/build-night-rain.jpg" width="49%" alt="Heavy rain at night, caught in her floodlights">
   <img src="media/build-hangar-lamplit.jpg" width="49%" alt="Elizabeth on her berth in the lamplit Hangar">
 </p>
-<p>
-  <img src="media/build-cradle.jpg" width="49%" alt="The Cradle, where you wake aboard Last Lantern">
-  <img src="media/build-swim.jpg" width="49%" alt="Swimming out to Elizabeth, afloat off a world&#39;s shore">
-</p>
-<p>
-  <img src="media/build-under-the-sea.jpg" width="49%" alt="Under the sea, its surface a window on the sky">
-  <img src="media/build-hull-arc.jpg" width="49%" alt="Out on Last Lantern&#39;s hull, under the Arc and its thread of light">
-</p>
-<p>
-  <img src="media/build-cabin.jpg" width="49%" alt="Her cabin, an early build, opening into her cockpit">
-  <img src="media/build-drive-over-sea.jpg" width="49%" alt="Elizabeth&#39;s drives burning low over a living world&#39;s sea">
-</p>
 
 ## What's in the Build So Far
 An early build runs on Windows PC, with mouse and keyboard or an Xbox controller. It isn't available to play yet. Everything below works in it.
@@ -97,7 +97,7 @@ An early build runs on Windows PC, with mouse and keyboard or an Xbox controller
 - Use her as a base, with a cabin, storage, a bunk, a workbench and floodlights
 
 ### Explore on foot
-- Walk for kilometres across terrain shaped by each world's climate: mountains, valleys, deserts, meadows and forests
+- Walk for kilometres across terrain shaped by each world's climate: mountains, valleys, deserts, meadows and forests, and climb from the plain into Rime's first range, up a valley that closes into a gorge of ice walls below Stareway
 - See the seasons turn, with rain, snow, hail and lying snow you leave footprints in
 - Brave Rime's cold with a fire you carry, the Waywarm, learned at Waykindle and made with your own waycoal, kept filled by the figure Draw from Stareway's last watcher, and the way-fires along its roads
 - Find your way with a gold, triangular map in the corner of your sight that fills in as you explore, turns its compass as you look round, and marks places close by that you haven't reached
