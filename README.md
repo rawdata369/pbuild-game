@@ -23,64 +23,64 @@ Most games hand you a universe. Pbuild asks you to make one, a world at a time, 
 Work-in-progress captures from the current build. Not final art.
 
 <p>
-  <img src="media/build-gorge-back.jpg" width="49%" alt="Looking back down the gorge on the road to Stareway, between walls of ice 150 m high">
-  <img src="media/build-valley-to-gorge.jpg" width="49%" alt="The road to Stareway climbs a valley that closes into a gorge of ice">
+  <img src="media/build-passage-from-edgestill.jpg" width="49%" alt="The Cold Passage from Edgestill: the gorge through the Delta arch">
+  <img src="media/build-creator-face.jpg" width="49%" alt="Choosing a face in the Wright creator: six faces, nine skin tones, and the hood down">
+</p>
+<p>
+  <img src="media/build-creator-body.jpg" width="49%" alt="The Wright creator in daylight: two bodies, three frames, height and build">
+  <img src="media/build-loading-rime.jpg" width="49%" alt="The loading screen for Rime: Edgestill&#x27;s street at dusk, taken in the game itself">
+</p>
+<p>
+  <img src="media/build-creator-faces.jpg" width="49%" alt="Three of the creator&#x27;s faces, at dusk, by firelight and in daylight">
+  <img src="media/build-loading-ship.jpg" width="49%" alt="The loading screen for Last Lantern: a Wright in the Observatory, with Rime beyond">
+</p>
+<p>
+  <img src="media/build-edgestill-stone.jpg" width="49%" alt="Edgestill in its new stone, with real flames in every brazier">
+  <img src="media/build-stillwright.jpg" width="49%" alt="The Stillwright, Stareway&#x27;s master, in the court it keeps">
+</p>
+<p>
+  <img src="media/build-kesh.jpg" width="49%" alt="Kesh, the smith who keeps Edgestill, beside his anvil">
+  <img src="media/build-halvi.jpg" width="49%" alt="Halvi, who keeps the fires at Waykindle">
+</p>
+<p>
+  <img src="media/build-rimeskulk.jpg" width="49%" alt="A Rimeskulk, a pack hunter in frosted fur and ice">
+  <img src="media/build-shardback.jpg" width="49%" alt="A Shardback, a heavy grazer with crystals of ice along its back">
+</p>
+<p>
+  <img src="media/build-mender.jpg" width="49%" alt="A Mender at work on the wall of Last Lantern&#x27;s Long Hall">
+  <img src="media/build-lamp-keeper.jpg" width="49%" alt="A Hushed Lamp-keeper, carrying a lantern on each arm">
+</p>
+<p>
+  <img src="media/build-watch-mender.jpg" width="49%" alt="A Hushed Watch-Mender, its rings turning about a crystal heart">
+  <img src="media/build-fire-mender.jpg" width="49%" alt="A Hushed Fire-Mender on the road north, its embers still burning">
+</p>
+<p>
+  <img src="media/build-rimebound.jpg" width="49%" alt="A Rimebound Mender, the ice grown out of its sides">
+  <img src="media/build-gorge-mouth.jpg" width="49%" alt="The mouth of the gorge on the road to Stareway: banded ice cliffs, sheltered firs and a frozen stream">
+</p>
+<p>
+  <img src="media/build-cave-mouth.jpg" width="49%" alt="The way-fire keeper&#x27;s cave, cut into the cliff beside the Cold Passage">
+  <img src="media/build-wenn.jpg" width="49%" alt="Wenn, the way-fire keeper, by his fire in the cave">
 </p>
 <p>
   <img src="media/build-ice-ledges.jpg" width="49%" alt="Rime&#x27;s first mountain range, its flank stepped with bands of ice ledges">
   <img src="media/build-road-to-stareway.jpg" width="49%" alt="At Stareway&#x27;s gate, the new range on the skyline">
 </p>
 <p>
-  <img src="media/build-snow-firs.jpg" width="49%" alt="Snow firs on the Cold Passage">
   <img src="media/build-road-north-autumn.jpg" width="49%" alt="A stone road through autumn woods on Rime">
-</p>
-<p>
   <img src="media/build-rime-from-observatory.jpg" width="49%" alt="Rime at night from the Observatory, where you look for a steady light on the ice">
-  <img src="media/build-cellar-stair.jpg" width="49%" alt="Down the cellar stair, tall enough to stand in, lit from the room above">
 </p>
 <p>
-  <img src="media/build-cellar-opening.jpg" width="49%" alt="A cellar under a house in the Kept Quarter, its opening rimmed in gold">
-  <img src="media/build-pit-stair.jpg" width="49%" alt="A pit with a stair out, its steps cut in rock low down and earth near the top">
-</p>
-<p>
-  <img src="media/build-pit-fir-wood.jpg" width="49%" alt="A pit dug with the building tool in a fir wood outside Edgestill, with a ramp to walk out by">
   <img src="media/build-map-delta.jpg" width="49%" alt="The map in the corner of your sight: a gold Delta with a compass ring that turns as you look round">
-</p>
-<p>
-  <img src="media/build-map-kept-quarter.jpg" width="49%" alt="The map fills in as you walk, and names the place you are in">
   <img src="media/build-tool-from-above.jpg" width="49%" alt="The building tool from above the Kept Quarter">
 </p>
 <p>
-  <img src="media/build-beside-elizabeth.jpg" width="49%" alt="Building on foot beside Elizabeth on the landing terrace">
   <img src="media/build-pyramid-night.jpg" width="49%" alt="Edgestill&#x27;s great pyramid at night">
-</p>
-<p>
-  <img src="media/build-stepped-pyramid.jpg" width="49%" alt="A stepped pyramid with a causeway up its face">
   <img src="media/build-waykindle.jpg" width="49%" alt="Rain on Waykindle, the first village">
 </p>
 <p>
-  <img src="media/build-road-north.jpg" width="49%" alt="The road north to Waykindle through an autumn wood in the rain">
-  <img src="media/build-inside-a-house.jpg" width="49%" alt="Inside one of the first town&#x27;s houses">
-</p>
-<p>
-  <img src="media/build-old-stones.jpg" width="49%" alt="A lane of old stones set in earth past the Kept Quarter&#x27;s houses">
   <img src="media/build-autumn-woods.jpg" width="49%" alt="Elizabeth set down in an autumn wood">
-</p>
-<p>
-  <img src="media/build-landing-terrace.jpg" width="49%" alt="On the landing terrace of Rime&#x27;s first town, snow falling">
   <img src="media/build-night-snow.jpg" width="49%" alt="Night snow in Elizabeth&#x27;s floodlights">
-</p>
-<p>
-  <img src="media/build-broadleaves.jpg" width="49%" alt="Broadleaf trees turning as the year cools">
-  <img src="media/build-autumn-walk.jpg" width="49%" alt="Fallen leaves, ferns and long shadows">
-</p>
-<p>
-  <img src="media/build-winter-set-down.jpg" width="49%" alt="Set down in a winter forest, snow still falling">
-  <img src="media/build-snow-on-firs.jpg" width="49%" alt="Snow on the firs after a fall">
-</p>
-<p>
-  <img src="media/build-night-rain.jpg" width="49%" alt="Heavy rain at night, caught in her floodlights">
-  <img src="media/build-hangar-lamplit.jpg" width="49%" alt="Elizabeth on her berth in the lamplit Hangar">
 </p>
 
 ## What's in the Build So Far
@@ -97,12 +97,13 @@ An early build runs on Windows PC, with mouse and keyboard or an Xbox controller
 - Use her as a base, with a cabin, storage, a bunk, a workbench and floodlights
 
 ### Explore on foot
-- Walk for kilometres across terrain shaped by each world's climate: mountains, valleys, deserts, meadows and forests, and climb from the plain into Rime's first range, up a valley that closes into a gorge of ice walls below Stareway
+- Make your own Wright: two bodies, lean to broad, short to tall and slim to heavy, with six faces and nine skin tones so far, and change them later whenever you like
+- Walk for kilometres across terrain shaped by each world's climate: mountains, valleys, deserts, meadows and forests, and climb from the plain into Rime's first range, up a valley that closes into a gorge of ice walls below Stareway, and up the gorge by a road cut in switchbacks into the ice, between walls stepped in ice cliffs and white with snow
 - See the seasons turn, with rain, snow, hail and lying snow you leave footprints in
 - Brave Rime's cold with a fire you carry, the Waywarm, learned at Waykindle and made with your own waycoal, kept filled by the figure Draw from Stareway's last watcher, and the way-fires along its roads
 - Find your way with a gold, triangular map in the corner of your sight that fills in as you explore, turns its compass as you look round, and marks places close by that you haven't reached
 - Swim and dive in seas whose waves follow the world's own wind and gravity
-- Gather rock, iron and ice, and study them aboard *Elizabeth* to learn about the world they came from
+- Fell trees for wood, gather rock, iron and ice, and study them aboard *Elizabeth* to learn about the world they came from
 
 ### Uncover Last Lantern
 - Explore a worldship three kilometres tall, from its frozen halls to the drive at its heart
