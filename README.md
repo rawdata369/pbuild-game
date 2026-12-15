@@ -83,6 +83,22 @@ Work-in-progress captures from the current build. Not final art.
   <img src="media/build-night-snow.jpg" width="49%" alt="Night snow in Elizabeth&#x27;s floodlights">
 </p>
 
+### From the first builds
+Where it started, back to Session 2: before the Vaelin, the first build let you choose one of four peoples.
+
+<p>
+  <img src="media/build-s39-near-watch.jpg" width="49%" alt="The near watch: the world you made, filling the Observatory&#x27;s sky (Session 39)">
+  <img src="media/build-s29-hangar-mouth.jpg" width="49%" alt="The Hangar&#x27;s mouth, a great triangle open on the stars (Session 29)">
+</p>
+<p>
+  <img src="media/build-s29-hall-of-time.jpg" width="49%" alt="The Hall of Time, lined with rings of light (Session 29)">
+  <img src="media/build-s29-forge-quickening.jpg" width="49%" alt="The Forge quickening green round the world on its pedestal (Session 29)">
+</p>
+<p>
+  <img src="media/build-s17-first-forge.jpg" width="49%" alt="The first Forge: a world held in gold rings above its console (Session 17)">
+  <img src="media/build-s02-four-peoples.jpg" width="49%" alt="The very first build: choose one of four peoples (Session 2)">
+</p>
+
 ## What's in the Build So Far
 An early build runs on Windows PC, with mouse and keyboard or an Xbox controller. It isn't available to play yet. Everything below works in it.
 
